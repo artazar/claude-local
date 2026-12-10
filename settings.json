@@ -29,7 +29,6 @@
       "Bash(cp *)",
       "Bash(mv *)",
       "mcp__context-mode__*",
-      "mcp__axme-code__*",
       "Read(.env.example)"
     ],
     "deny": [
@@ -73,7 +72,6 @@
     "telegram@claude-plugins-official": true,
     "atlassian@claude-plugins-official": true,
     "slack@claude-plugins-official": true,
-    "axme-code@claude-community": true,
     "andrej-karpathy-skills@karpathy-skills": true,
     "ponytail@ponytail": true,
     "dodopayments@dodopayments": true,
