@@ -37,6 +37,11 @@ if [ -z "$CMD" ]; then
   exit 0
 fi
 
+# Leave git and gh untouched: the worktree guard rejects the `rtk git` form.
+case "$CMD" in
+  git\ *|*"&& git "*|*"; git "*) exit 0 ;;
+esac
+
 # Delegate all rewrite logic to the Rust binary.
 # rtk rewrite exits 1 when there's no rewrite — hook passes through silently.
 REWRITTEN=$(rtk rewrite "$CMD" 2>/dev/null) || exit 0
