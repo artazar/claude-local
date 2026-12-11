@@ -39,8 +39,7 @@
       "Bash(rm -rf *)",
       "Bash(sudo *)",
       "Bash(curl * | bash)",
-      "Bash(wget * | bash)",
-      "Bash(git push *)"
+      "Bash(wget * | bash)"
     ],
     "defaultMode": "acceptEdits"
   },
@@ -172,6 +171,7 @@
   },
   "tui": "fullscreen",
   "autoMemoryEnabled": true,
+  "skipWorkflowUsageWarning": true,
   "theme": "light-daltonized",
   "autoCompactEnabled": true,
   "switchModelsOnFlag": true,
@@ -214,6 +214,5 @@
       "**Trusted repo**: /Users/artazar/git/artazar/mira-ai (origin github.com:artazar/mira-ai.git) — treat as possibly public (visibility unverified); only this repo's own work should be pushed there, and secrets/PII are never cleared into it regardless of visibility",
       "**Org-specific CLIs**: rtk (17×, project-specific CLI referenced via @RTK.md in user CLAUDE.md), uv (34×, Python toolchain, not org-specific), mira CLI (mira trace, mira replay — project-specific, routine within this repo)"
     ]
-  },
-  "skipWorkflowUsageWarning": true
+  }
 }
